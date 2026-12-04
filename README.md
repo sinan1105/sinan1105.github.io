@@ -167,9 +167,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Contact
 
 - **Name**: Sinan K
-- **Email**: [your-email@example.com]
-- **LinkedIn**: [your-linkedin-profile]
-- **GitHub**: [your-github-profile]
+- **Email**: sinank1105@gmail.com
+- **LinkedIn**: www.linkedin.com/in/sinan-k-3a406a2a1
+- **GitHub**: sinan1105
 
 ## 🙏 Acknowledgments
 
